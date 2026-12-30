@@ -1,0 +1,15 @@
+PRIYA DESHMUKH
+
+Contact: priya.deshmukh@gmail.com
+Location: Pune, Maharashtra
+
+Professional Summary:
+Data Engineer with 3 years of experience
+in data processing and cloud technologies.
+
+Technical Skills:
+Python, SQL, PySpark, Databricks, AWS
+
+Work Experience:
+Data Engineer
+2023 - Present

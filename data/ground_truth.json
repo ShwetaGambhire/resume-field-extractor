@@ -1,0 +1,144 @@
+[
+    {
+        "resume_id": "resume_01",
+        "name": "Rahul Sharma",
+        "email": "rahul@gmail.com",
+        "total_years_experience": 4.0,
+        "skills": ["Python", "SQL", "AWS", "Excel", "Power BI"]
+    },
+    {
+        "resume_id": "resume_02",
+        "name": "PRIYA DESHMUKH",
+        "email": "priya.deshmukh@gmail.com",
+        "total_years_experience": 3.0,
+        "skills": ["Python", "SQL", "PySpark", "Databricks", "AWS"]
+    } ,
+     {
+    "resume_id": "resume_03",
+    "name": "Anjali Patil",
+    "email": "anjali.patil@yahoo.com",
+    "total_years_experience": 6.0,
+    "skills": ["Python", "SQL", "Excel", "Tableau"]
+     },
+     {
+    "resume_id": "resume_04",
+    "name": "Vikram Joshi",
+    "email": "vikram.joshi@outlook.com",
+    "total_years_experience": 2.5,
+    "skills": ["Python", "SQL", "PySpark", "AWS", "Databricks"]
+     },
+     {
+    "resume_id": "resume_05",
+    "name": "NEHA KULKARNI",
+    "email": "neha.kulkarni@gmail.com",
+    "total_years_experience": 7.0,
+    "skills": ["Python", "SQL", "Power BI", "Excel", "MongoDB"]
+     },
+     {
+    "resume_id": "resume_06",
+    "name": "Amit Verma",
+    "email": "amit.verma@company.in",
+    "total_years_experience": 3.0,
+    "skills": ["Python", "SQL", "Java", "Machine Learning"]
+     },
+     {
+    "resume_id": "resume_07",
+    "name": "Sneha Rao",
+    "email": "sneha.rao@gmail.com",
+    "total_years_experience": 5.0,
+    "skills": ["Python", "SQL", "Pandas", "Machine Learning", "Tableau"]
+     },
+    
+     {
+    "resume_id": "resume_08",
+    "name": "Karan Mehta",
+    "email": "karan.mehta@gmail.com",
+    "total_years_experience": 8.0,
+    "skills": ["Python", "SQL", "AWS", "Java"]
+     },
+     {
+    "resume_id": "resume_09",
+    "name": "DIVYA NAIR",
+    "email": "divya.nair@outlook.com",
+    "total_years_experience": 1.5,
+    "skills": ["SQL", "Excel", "Power BI"]
+     },
+     {
+    "resume_id": "resume_10",
+    "name": "Arjun Singh",
+    "email": "arjun.singh@yahoo.com",
+    "total_years_experience": 10.0,
+    "skills": ["Python", "SQL", "PySpark", "AWS", "Databricks"]
+     },
+     {
+    "resume_id": "resume_11",
+    "name": "MEERA SHAH",
+    "email": "meera.shah@gmail.com",
+    "total_years_experience": 2.0,
+    "skills": ["SQL", "Power BI", "Excel", "Tableau"]
+     },
+     {
+    "resume_id": "resume_12",
+    "name": "Rohit Kulkarni",
+    "email": "rohit.kulkarni@gmail.com",
+    "total_years_experience": 3.5,
+    "skills": ["Python", "SQL", "Pandas", "Machine Learning"]
+     },
+     {
+    "resume_id": "resume_13",
+    "name": "Pooja Sharma",
+    "email": null,
+    "total_years_experience": 4.0,
+    "skills": ["Python", "SQL", "Power BI", "Excel"]
+     },
+     {
+    "resume_id": "resume_14",
+    "name": "Akash Gupta",
+    "email": "akash.gupta@gmail.com",
+    "total_years_experience": null,
+    "skills": ["Python", "SQL", "AWS", "Java"]
+     },
+     {
+    "resume_id": "resume_15",
+    "name": "Riya Kapoor",
+    "email": "riya.kapoor@gmail.com",
+    "total_years_experience": 2.0,
+    "skills": []
+     },
+     {
+    "resume_id": "resume_16",
+    "name": "Rahul Desai",
+    "email": "rahul.desai@gmail.com",
+    "total_years_experience": 6.0,
+    "skills": ["Python", "SQL", "Excel", "Tableau"]
+     },
+    {
+    "resume_id": "resume_17",
+    "name": "Nikhil Jain",
+    "email": "nikhil.jain@gmail.com",
+    "total_years_experience": 3.0,
+    "skills": ["Python", "SQL", "PySpark", "AWS"]
+     },
+    {
+    "resume_id": "resume_18",
+    "name": "Kavita More",
+    "email": "kavita.more@gmail.com",
+    "total_years_experience": 5.0,
+    "skills": ["Python", "SQL", "Power BI", "Excel", "Tableau"]
+     },
+     {
+    "resume_id": "resume_19",
+    "name": "Sanjay Rao",
+    "email": "sanjay.rao@gmail.com",
+    "total_years_experience": 7.0,
+    "skills": ["Python", "SQL", "AWS", "MongoDB"]
+     },
+     {
+    "resume_id": "resume_20",
+    "name": "Anita Kulkarni",
+    "email": "anita.kulkarni@gmail.com",
+    "total_years_experience": null,
+    "skills": ["Python", "SQL", "Power BI", "Excel"]
+     }
+
+]

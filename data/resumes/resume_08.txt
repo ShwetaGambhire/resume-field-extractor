@@ -1,0 +1,6 @@
+Name: Karan Mehta
+Email: karan.mehta@gmail.com
+
+Experience: 8+ years
+
+Skills: Python, SQL, Java, AWS

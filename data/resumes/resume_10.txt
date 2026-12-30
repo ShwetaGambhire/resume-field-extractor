@@ -1,0 +1,8 @@
+Arjun Singh
+arjun.singh@yahoo.com
+
+Professional Summary:
+Cloud Data Engineer with 10 years of experience.
+
+Skills:
+AWS, Python, SQL, Databricks, PySpark

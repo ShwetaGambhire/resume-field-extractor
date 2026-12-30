@@ -1,0 +1,9 @@
+Vikram Joshi
+
+Email: vikram.joshi@outlook.com
+
+Profile:
+Data Engineer with 2.5 years of experience.
+
+Skills:
+Python, SQL, PySpark, AWS, Databricks

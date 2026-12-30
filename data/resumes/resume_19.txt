@@ -1,0 +1,9 @@
+Sanjay Rao
+
+Personal Email: sanjay.rao@gmail.com
+Work Email: sanjay.rao@company.com
+
+Experience: 7 years
+
+Skills:
+Python, SQL, MongoDB, AWS

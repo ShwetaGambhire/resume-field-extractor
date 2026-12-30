@@ -1,0 +1,11 @@
+Email: nikhil.jain@gmail.com
+
+Contact: 9876543210
+
+Candidate Name: Nikhil Jain
+
+Professional Summary:
+Data Engineer with 3 years of experience.
+
+Skills:
+Python, SQL, PySpark, AWS

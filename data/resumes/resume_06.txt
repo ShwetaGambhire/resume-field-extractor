@@ -1,0 +1,9 @@
+Amit Verma
+
+amit.verma@company.in
+
+Professional Summary:
+Software Developer with 3 years of experience.
+
+Technical Skills:
+Java, Python, SQL, Machine Learning
