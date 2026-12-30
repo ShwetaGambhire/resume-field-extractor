@@ -110,24 +110,27 @@ for field, counts in field_results.items():
         f"({accuracy:.2f}%)"
     )
 
+# Print failure analysis
+if failures:
+    failures.sort(
+        key=lambda item: item["error_count"],
+        reverse=True
+    )
 
-# Print five worst failures
-failures.sort(
-    key=lambda item: item["error_count"],
-    reverse=True
-)
+    print("\n========== FIVE WORST FAILURES ==========")
 
-print("\n========== FIVE WORST FAILURES ==========")
+    for failure in failures[:5]:
+        print(f"\nResume: {failure['resume_id']}")
+        print(f"Number of errors: {failure['error_count']}")
 
-for failure in failures[:5]:
+        for error in failure["errors"]:
+            print(f"Field: {error['field']}")
+            print(f"Expected: {error['expected']}")
+            print(f"Predicted: {error['predicted']}")
 
-    print(f"\nResume: {failure['resume_id']}")
-    print(f"Number of errors: {failure['error_count']}")
-
-    for error in failure["errors"]:
-        print(f"Field: {error['field']}")
-        print(f"Expected: {error['expected']}")
-        print(f"Predicted: {error['predicted']}")
-
+else:
+    print("\n========== FAILURE ANALYSIS ==========")
+    print("No incorrect predictions were found.")
+    print("Final evaluation failures: 0")
 
 print("\n========== EVALUATION COMPLETED ==========")
