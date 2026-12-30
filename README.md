@@ -41,7 +41,7 @@ Python 3.10 or later is recommended.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ShwetaGambhire/resume-field-extractor.git
 cd resume-field-extractor
 ```
 
