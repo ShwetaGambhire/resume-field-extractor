@@ -20,7 +20,7 @@ Implemented a rule-based resume field extractor using Python regular expressions
 | Experience | 18 | 20 | 90% |
 | Skills | 20 | 20 | 100% |
 
-## Five Worst Failures
+## Five Historical Baseline Failures-Before Improvements
 
 1. Resume 08: Name extraction included the `Name:` label.
 2. Resume 11: Experience format `2 years experience` was not recognized.
